@@ -1,0 +1,13 @@
+{
+  "name": "mai-vang-site-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node check.mjs && node browser.mjs"
+  },
+  "devDependencies": {
+    "parse5": "8.1.1",
+    "playwright": "1.66.1",
+    "three": "0.128.0"
+  }
+}
